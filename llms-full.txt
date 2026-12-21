@@ -173,3 +173,7 @@
 - **Remonty i budowy etapowe:** Kosztorys i budowa z podziałem na etapy, Przeroby częściowe i zaawansowanie %, Panel klienta online, Import kosztorysów KNR / ATH
 - **Finanse, marża i dokumenty:** Faktury, zaliczki i rozliczenia, Koszty i faktury zakupowe ze zdjęcia, Statystyki przychodów firmy, Rentowność i marża na każdym zleceniu, Paczka dokumentów dla księgowej, Automatyczne powiadomienia SMS / e-mail, Import bazy klientów i cennika z AI (5 min), Magazyn z kodami kreskowymi i partiami, Pełna księgowość (księgi rachunkowe)
 - **Technologia i polskie wymogi:** Praca bez zasięgu (tryb offline), E-faktura KSeF 2.0 (FA(3))
+## Aktualizacja redakcyjna grudzień 2026 (Avantium App — ocena 9,0/10)
+- **Zweryfikowana cena (20.12.2026):** Plan Pro 99 zł/mies. (84 zł rocznie, 75 zł na 2 lata) + 39 zł/mies. za kolejną osobę. Moduł Projektów opcjonalny osobno.
+- **9 wdrożonych funkcji:** Dostawcy 2.0 (cenniki Excel/CSV, najtańszy dostawca, alert cenowy >+2 %, tarcza IBAN); faktury kosztowe z terminami, płatnościami częściowymi i podziałem AI między budowy; dwukierunkowy iCal; Zadania zespołu ze wzmiankami/zdjęciami; masowa migracja AI do 50 plików; Portal Klienta i prywatny Portal Podwykonawców; własne warunki, podwójny podpis, faktury częściowe i KSeF 2.0; Tahoe desktop, iOS 27 i /m.
+- **Ograniczenia i polskie alternatywy:** młoda platforma (2025/2026), Moduł Projektów osobno, brak KNR/Norma, brak magazynu z kodami kreskowymi i pełnej księgowości ZUS/JPK (inFakt, wFirma). Alternatywy branżowe: SCCOT, Locatick, Plancraft, BIMestiMate.
